@@ -23,7 +23,7 @@ const Footer = ({ logo, menu, background }) => {
           <h3>Contact Us</h3>
           <ul>
             <li>
-              <strong>Regd Office:</strong># 19, Sky One, Prestige Skytech, Finanicial Dist, Nanakramguda, Gachibowli, Serilingampally, Hyderabad, Telangana- 500032, India.
+              <strong>Regd Office:</strong># 19, Sky One, Prestige Skytech, Financial Dist, Nanakramguda, Gachibowli, Serilingampally, Hyderabad, Telangana- 500032, India.
             </li>
             <li>
               <strong>Telephone:</strong>040-40733000
